@@ -8,14 +8,12 @@ import { Component } from '@angular/core';
 })
 export class OurPartnerComponent {
  ourPartner = [
-    { imageUrl: 'partner-img1.jpeg'  },
-    { imageUrl: 'partner-img2.jpeg' },
-    { imageUrl: 'partner-img3.jpeg' },
-    { imageUrl: 'partner-img4.jpeg' },
-    { imageUrl: 'partner-img5.jpeg' },
-    { imageUrl: 'partner-img6.jpeg' },
-    { imageUrl: 'partner-img7.png' },
-    { imageUrl: 'partner-img8.png' }
+    { imageUrl: 'aishwaryamgroceries.jpeg'  },
+    { imageUrl: 'edenfresh.jpeg' },
+    { imageUrl: 'ponnalagitraders.jpeg' },
+    { imageUrl: 'thondikaruvadu.jpeg' },
+    { imageUrl: 'skenterprises.jpeg' },
+
   ];
 
   visibleImages:any;

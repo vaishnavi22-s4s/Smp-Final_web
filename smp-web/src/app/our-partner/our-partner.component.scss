@@ -43,7 +43,7 @@
       font-style: bold;
   }
 .our-partner-container {
-  display: grid;
+  display: flex;
   grid-template-columns: repeat(4, 1fr); /* 4 columns */
   gap: 20px;
   justify-items: center;
